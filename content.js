@@ -83,7 +83,7 @@ window.CALENDAR = {
       title: "Une petite surprise",
       blocks: [
         { type: "emoji",   emoji: "🎁​" },
-        { type: "image",   src: "assets/skullpanda3.png", caption: "" },
+        { type: "image",   src: "assets/skullpanda3.png", caption: "(La photo est un exemple, même si je sais que tu adores celle-là eheh)" },
         { type: "quote", text: "Un Bon « SKULLPANDA » : Je t'en offre pas une mais DEUX de ton choix ! On cherche ensemble si tu veux, fais-toi plaisir chou <3" }
       ]
     },
@@ -93,15 +93,15 @@ window.CALENDAR = {
       blocks: [
         { type: "emoji", emoji: "🍣" },
         { type: "quote", text: "Un Bon « Sushis » de 30€ : tu commande ce que tu veux, quand tu veux, je te fais le virement :)" },
-        { type: "letter", letter: "C", index: 0 }
+        { type: "letter", letter: "E", index: 5 }
       ]
     },
     {
       day: 5,
       title: "Tout à toi",
       blocks: [
-        { type: "text", text: "Aujourd'hui c'est un Bon « Je suis tout à toi sur le jeu de ton choix » : DbD, LoL, Valorant, Rocket ou ce que tu veux" },
-        { type: "quote",   text: "Et en bonus je t'envoie 10€ en cadeau pour le jeu de ton choix, skin LoL, DbD,... ^^" }
+        { type: "quote", text: "Aujourd'hui c'est un Bon « Je suis tout à toi sur le jeu de ton choix » : DbD, LoL, Valorant, Rocket ou ce que tu veux" },
+        { type: "note",   text: "Et en bonus je t'envoie 10€ en cadeau pour le jeu de ton choix, skin LoL, DbD,... ^^" }
       ]
     },
     {
@@ -169,7 +169,7 @@ window.CALENDAR = {
   },
   signature: "Avec nos salutations magiques,\nLa directrice adjointe\n(et non, ce n'est pas Matthieu qui a écrit cette lettre)"
 },
-        { type: "letter", letter: "E", index: 1 }
+        { type: "letter", letter: "S", index: 4 }
       ]
     },
     {
@@ -214,7 +214,7 @@ window.CALENDAR = {
       title: "Surprise pour nous deux",
       blocks: [
         { type: "emoji", emoji: "🎉​" },
-        { type: "image", src: "assets/portecle.png", caption: "" },
+        { type: "image", src: "assets/portecle.png", caption: "(L'image est un exemple, je n'ai encore rien confirmé)" },
         { type: "quote", text: "Aujourd'hui, la case est pour nous deux !\n\nJe te propose qu'on s'achète des portes-clés : un pour toi, un pour moi. Pour qu'on est un petit truc de l'autre, tous les jours, même quand on est loin.\n\nJ'ai déjà des petites idées ! Envoie-moi un message qu'on en discute ^^" },
       ]
     },
@@ -295,7 +295,7 @@ window.CALENDAR = {
       blocks: [
         { type: "quote", text: "Huit pronostics légers, sans pression : tu les remplis de ton côté, moi du mien, et on compare plus tard ^^" },
         { type: "list", items: ["Notre premier fou rire, à cause de quoi ?", "Qui fera la première blague nulle ?", "La première chose qu'on mangera ensemble ?", "La première chose qu'on achètera ensemble ?", "La première chanson qu'on écoutera ensemble ?", "Qui aura le plus froid dehors ?", "Le premier film ou la première série qu'on regardera ?", "Qui sera le premier à dire « c'est bizarre de te voir en vrai » ?"] },
-        { type: "letter", letter: "I", index: 3 }
+        { type: "letter", letter: "C", index: 0 }
       ]
     },
     {
@@ -344,7 +344,7 @@ window.CALENDAR = {
   stub: "Admis à deux",
   note: "Valable une fois, à présenter à ton voisin de siège."
 },
-{ type: "letter", letter: "S", index: 4 }
+{ type: "letter", letter: "I", index: 3 }
       ]
     },
     {
@@ -362,7 +362,7 @@ window.CALENDAR = {
         { type: "text", text: "Demain tu as une grosse journée qui t'attends ! Alors voici une playlist d'Orelsan avec tes titres préférés. Je te laisse aussi la possibilité d'aller écouter ma petite playlist de son qui me font penser à toi <3" },
         { type: "quote", text: "Et sans oublier 15€ pour un petit souvenir là-bas !" },
         { type: "link", label: "Playlist Orelsan", url: "https://open.spotify.com/" },
-        { type: "link", label: "Playlist de son pour toi", url: "https://open.spotify.com/" }
+        { type: "link", label: "Playlist de son pour toi", url: "https://open.spotify.com/playlist/3GS4QT9MM7VGFOVLpbyBUx?si=4fe2f9cb134b4a5d" }
       ]
     },
     {
@@ -377,7 +377,7 @@ window.CALENDAR = {
       title: "La dernière case",
       blocks: [
         { type: "quote", text: "C'est la dernière case que tu ouvres aujourd'hui..." },
-        { type: "letter", letter: "E", index: 5 }
+        { type: "letter", letter: "E", index: 1 }
       ]
     }
   ]
