@@ -194,7 +194,7 @@ window.CALENDAR = {
   threshold: 7,
   win: "Tu connais tes classiques. Ton prix est débloqué :",
   lose: "Presque ! Tu peux retenter ta chance.",
-  prize: "Bon XO : un mois de Spotify Premium offert. Si tu préfères autre chose, 15 € pour un produit dérivé de ton artiste préféré.",
+  prize: "Bon XO : un mois de Spotify Premium offert. Sinon si tu préfères, on cherche ensemble pour un « produit dérivé » de ton artiste préféré (merch,etc…)",
   questions: [
     { q: "⏳♾️", options: ["Timeless", "After Hours", "Sacrifice", "Less Than Zero"], answer: 0 },
     { q: "🌃💡😵", options: ["Starboy", "Blinding Lights", "The Hills", "Earned It"], answer: 1 },
