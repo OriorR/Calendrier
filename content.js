@@ -7,7 +7,7 @@
    Types de blocs disponibles :
    { type: "title",   text: "Un sous-titre" }
    { type: "text",    text: "Un paragraphe.\nAvec retour à la ligne." }
-   { type: "emoji",   emoji: "💌" }
+   { type: "emoji",   emoji: "💅🏻" }
    { type: "image",   src: "assets/photo.jpg", caption: "Légende", tilt: true }
    { type: "link",    label: "Écouter", url: "https://..." }
    { type: "qr",      url: "https://...", label: "Scanne-moi" }
@@ -176,18 +176,19 @@ window.CALENDAR = {
       day: 9,
       title: "Une histoire pour t'endormir",
       blocks: [
-        { type: "quote", text: "Je t'ai préparé une petite histoire spécialement pour toi, pour t'aider à t'endormir, écoute :)" },
-        { type: "audio", src: "assets/message-vocal.mp3", label: "" },
-        { type: "text", text: "Si tu préfères lire plutôt qu'écouter, voici la transcription : " },
-        { type: "note", text: "Il était..." }
+        { type: "quote", text: "Je t'ai préparé une petite histoire spécialement pour toi, pour t'aider à t'endormir, tu peux l'écouter si tu veux :)" },
+        { type: "audio", src: "assets/conte_final_feu_mobile.mp3", label: "" },
+        { type: "quote", text: "Si tu préfères lire plutôt qu'écouter, voici la transcription : " },
+        { type: "title", text: "La lanterne rouge" },
+        { type: "text", text: "Au bord d'une forêt sombre, un petit village où la nuit tombait plus tôt qu'ailleurs.\n\nDans ce village vivait une jeune femme qu'on appelait la Gardienne. Chaque soir, quand le ciel devenait violet, elle prenait une lanterne rouge et marchait jusqu'à la lisière du bois. Là, elle allumait une flamme, une seule, et la posait sur une vieille pierre couverte de mousse.\n\nPersonne ne savait vraiment pourquoi. On disait seulement que, tant que la lanterne brillait, les ombres de la forêt restaient à leur place.\n\nLa Gardienne n'avait pas peur de l'obscurité. Elle aimait le silence des arbres, l'odeur de la terre mouillée, le bruit de ses pas sur les feuilles. Elle s'asseyait près de la pierre, enroulée dans sa cape, et elle écoutait la forêt respirer.\n\nUne nuit d'hiver, alors que la neige commençait à tomber, elle entendit quelque chose de nouveau. Pas un loup. Pas le vent. Une voix.\n\n« Ta lumière est magnifique », disait la voix, quelque part entre les arbres.\n\nLa Gardienne leva sa lanterne. Elle ne vit rien. Seulement les troncs noirs, et la neige qui tombait doucement.\n\n« Qui est là ? »\n\n« Quelqu'un qui vit de l'autre côté. Là où les arbres sont si serrés que la lumière n'arrive jamais. Ça fait longtemps que je regarde ta lanterne. Chaque soir, c'est la seule chose que je vois. »\n\nLa voix n'était pas effrayante. Elle était grave, calme, un peu timide.\n\n« Pourquoi tu ne t'approches pas ? »\n\nUn silence. Puis : « Parce que je ne sais pas si tu aimerais ce que tu verrais. »\n\nLa Gardienne ne répondit pas tout de suite. Elle posa la lanterne sur la pierre, s'assit, et dit simplement : « Alors reste là. On peut parler comme ça. »\n\nEt ils parlèrent. Ce soir-là, puis le soir suivant, puis tous les soirs d'après.\n\nIl lui racontait la forêt profonde : les rivières qui coulent sans bruit, les cerfs aux bois couverts de givre, les fleurs pâles qui ne s'ouvrent que la nuit. Elle lui racontait le village, ses journées, les choses qui lui pesaient sur le cœur, et celles qui la faisaient rire.\n\nIl l'écoutait toujours jusqu'au bout. Il ne lui disait jamais ce qu'elle devait faire. Il disait seulement : « Je suis là. »\n\nPeu à peu, la Gardienne se surprit à attendre la nuit. Elle marchait plus vite vers la lisière. Elle restait plus longtemps près de la pierre. Et quand elle rentrait chez elle, tard, les joues froides, elle avait l'impression d'emporter un peu de cette voix avec elle, comme une braise au creux de ses mains.\n\nUne nuit, la neige était si épaisse que tout s'était tu, même la forêt.\n\n« Demain, c'est la nuit la plus longue de l'année, dit la voix. Cette nuit-là, un chemin s'ouvre à travers les arbres. Juste une fois. »\n\nLa Gardienne serra sa cape contre elle.\n\n« Et si je venais ? »\n\n« Tu n'es pas obligée. »\n\n« Je sais. »\n\nElle regarda la flamme. Et l'espace d'un instant, elle crut voir, tout au fond des arbres, deux yeux qui brillaient doucement. Pas des yeux de monstre. Des yeux qui attendaient.\n\nLe lendemain soir, elle alluma la lanterne, comme toujours. Mais cette fois, elle ne la posa pas sur la pierre. Elle la garda dans sa main.\n\nEntre deux grands arbres noirs, un sentier était apparu. Il était étroit, couvert de neige fraîche, et on ne voyait pas où il menait. Tout au bout, très loin, une petite lumière répondait à la sienne.\n\nLa Gardienne respira profondément. Le froid lui piquait le nez. Son cœur battait fort, mais ce n'était pas de la peur. Pas vraiment.\n\nElle fit un pas sur le sentier. Puis un autre.\n\nDerrière elle, le village s'endormait. Devant elle, la forêt retenait son souffle. Et la petite lumière, au bout du chemin, se rapprochait doucement.\n\nCe qu'elle trouva là-bas… c'est à toi de l'imaginer, les yeux fermés.\n\nBonne nuit, bisous" },
       ]
     },
     {
       day: 10,
       title: "Quiz musical",
       blocks: [
-        { type: "text", text: "Dix questions, tu associe les Emojis avec le titre de la musique !" },
-        { type: "quote", text: "Si tu trouves au moins 7 sons sur les 10, il y a une surprise ^^" },
+        { type: "quote", text: "Dix questions, tu associe les Emojis avec le titre de la musique !" },
+        { type: "text", text: "Si tu trouves au moins 7 sons sur les 10, il y a une surprise ^^" },
         {
   type: "quiz",
   threshold: 7,
@@ -211,11 +212,11 @@ window.CALENDAR = {
     },
     {
       day: 11,
-      title: "Surprise pour nous deux",
+      title: "Manucure",
       blocks: [
-        { type: "emoji", emoji: "🎉​" },
-        { type: "image", src: "assets/portecle.png", caption: "(L'image est un exemple, je n'ai encore rien confirmé)" },
-        { type: "quote", text: "Aujourd'hui, la case est pour nous deux !\n\nJe te propose qu'on s'achète des portes-clés : un pour toi, un pour moi. Pour qu'on est un petit truc de l'autre, tous les jours, même quand on est loin.\n\nJ'ai déjà des petites idées ! Envoie-moi un message qu'on en discute ^^" },
+        { type: "emoji",   emoji: "💅🏻" },
+        { type: "quote", text: "Un Bon « Manucure » à activer quand tu veux ! Tu prends rendez-vous, je m'occupe du reste ^^" },
+        { type: "note", text: "Petit bonus : si tu n'as pas envie de manucure, ce bon marche aussi pour un petit coffret bien-être de ton choix. Une brosse à cheveux, une crème, un rouge à lèvres, un eye-liner… L'idée, c'est juste que tu prennes soin de toi, en te faisant plaisir." },
       ]
     },
     {
@@ -230,44 +231,44 @@ window.CALENDAR = {
       day: 13,
       title: "Ouvre quand…",
       blocks: [
-        { type: "text", text: "Voici 6 lettres qui vont t'accompagner quand tu en auras besoin, je suis là ptit cœur !" },
+        { type: "quote", text: "Voici 6 lettres qui vont t'accompagner quand tu en auras besoin, je suis là ptit cœur !" },
         {
   type: "envelopes",
   items: [
     { label: "Ouvre quand tu doutes de toi", art: "star", color: "rose",
-      text: "Je sais que ta tête est parfois dure avec toi. Alors je te le dis pendant que tu lis : tu es bien plus forte que tu ne le crois. Tu continues même les jours où c'est lourd, et ça, c'est du courage. Si tu doutes, emprunte-moi un peu de ma confiance en toi : j'en ai assez pour deux." },
+      text: "Je sais que ta tête est parfois dure avec toi. Alors je te le dis : tu es bien plus forte que tu ne le crois. Tu continues même les jours où c'est compliqué et qu'on te sollicite beaucoup, même si ça te demande beaucoup d'énergie, c'est vraiment admirable. Si tu doutes, emprunte-moi un peu de ma confiance en toi : j'en ai assez pour deux ^^" },
     { label: "Ouvre quand tu as besoin de rire", art: "smile", color: "beurre",
-      text: "[Ta meilleure blague, ou un moment drôle entre vous.] Et si ça ne marche pas, imagine-moi en train de [une chose ridicule]. Voilà. Tu souris, ne mens pas." },
+      text: "Tu te souviens quand j'ai découvert avec toi les soundboards de ton serveur, c'était un moment vraiment drôle dans mes souvenirs. Et si ça ne marche pas, imagine-moi juste en train de me faire chase sur Dbd avec mon super niveau évidemment, c'est très rapide du coup mais drôle j'espère MDR. Voilà. Tu souris, ne mens pas :)" },
     { label: "Ouvre quand tu n'arrives pas à dormir", art: "moon", color: "blanc",
-      text: "Ferme les yeux et respire comme si tu soufflais sur un chocolat trop chaud. Envoie-moi un message si tu veux : même si je dors, il sera là à mon réveil, et moi aussi. Et si le sommeil ne vient toujours pas, relis le conte de la case 9." },
+      text: "Ferme les yeux et respire calmement, tout va bien. Envoie-moi un message si tu veux : même si je dors, il sera là à mon réveil, et moi aussi. Et si le sommeil ne vient toujours pas, il y a toujours la case 9…" },
     { label: "Ouvre quand je te manque", art: "hearts", color: "rouge",
-      text: "Tu me manques aussi, sûrement au même moment. Regarde la lune ce soir : je la regarderai aussi. [Une chose que tu feras avec elle la prochaine fois que vous vous verrez.]" },
+      text: "Tu me manques aussi, sûrement au même moment. Regarde la lune ce soir, je la regarderai aussi. On a encore tellement de choses à faire tout les deux, pleins de jeux à découvrir ensemble, des voyages, et aussi des moments simple ensemble, promis ça arrive vite !" },
     { label: "Ouvre quand tu es fière de toi", art: "medal", color: "creme",
-      text: "Alors moi aussi. Raconte-moi tout, dans les moindres détails : je veux le vivre avec toi. Et garde ce moment en tête pour la prochaine fois que tu douteras. C'est la preuve que tu en es capable." }
+      text: "Alors moi aussi ! Raconte-moi tout, dans les moindres détails : je veux le vivre avec toi !! Et garde ce moment en tête pour la prochaine fois que tu douteras. C'est la preuve que tu en es capable <3" }
   ]
 }
       ]
     },
     {
       day: 14,
-      title: "Notre futur",
+      title: "La suite…",
       blocks: [
-        { type: "text", text: "On se voit dans cinq jours... Voilà une petite idée de programme, dans les grandes lignes ^^. Rien n'est obligatoire, si on a juste envie de chill, on change tout !" },
+        { type: "text", text: "On se voit dans cinq jours… Voilà une petite idée de programme, dans les grandes lignes ^^. Rien n'est obligatoire, si on a juste envie de chill, on change tout !" },
 {
   type: "program",
   days: [
     { day: "Sam 19", emoji: "🫶🏻", name: "Enfin",
-      items: ["Les premiers instant ensemble, en prenant le temps", "Notre premier repas ensemble", "Une soirée tranquille, à se découvrir en vrai"] },
+      items: ["Enfin on se rencontre en vrai", "Notre premier repas ensemble", "Une soirée chill à parler de tout et de rien"] },
     { day: "Dim 20", emoji: "🎬", name: "Cinéma",
       items: ["Grasse matinée évidemment", "Une balade au marché de Noël", "Le ciné du soir ^^"] },
-    { day: "Lun 21", emoji: "🎮", name: "Rien que nous",
-      items: ["Une journée pour faire ce qu'on veux", "Petit tour de la ville et des boutiques", "Un film Harry Potter, avec une bonne commande évidemment"] },
+    { day: "Lun 21", emoji: "✨", name: "Rien que nous",
+      items: ["Une journée pour faire ce qu'on veux", "Petit tour de la ville et des boutiques", "Un film tranquille, avec une bonne commande évidemment"] },
     { day: "Mar 22", emoji: "📸", name: "Le départ",
-      items: ["Plein de souvenirs, et difficile de partir", "Tu dois te préparer pour ton concert", "Ton cadeau de Noël, à ne pas ouvrir avant le 25"] }
+      items: ["Plein de souvenirs", "Tu vas te préparer pour les fêtes", "Tu me manqueras déjà"] }
   ]
 },
 { type: "title", text: "Et plus tard…" },
-{ type: "list", items: ["Aller à un concert ensemble", "Partir quelque part, juste tous les deux", "Cuisiner un vrai repas ensemble", "Un parc d'attraction juste nous deux"] },
+{ type: "list", items: ["Aller à un concert ensemble", "Partir quelque part, juste tous les deux", "Cuisiner un vrai repas ensemble", "Un parc d'attraction (Par exemple Disney…)"] },
       ]
     },
     {
@@ -279,13 +280,24 @@ window.CALENDAR = {
   type: "stories",
   title: "Une journée avec moi",
   items: [
-    { src: "assets/exemple-story-1.jpg", time: "7h12", caption: "Le réveil. Oui, je suis frais le matin." },
-    { src: "assets/exemple-story-2.jpg", time: "8h05", caption: "Le trajet. [Ce que tu vois sur la route]" },
-    { src: "assets/exemple-story-clip.mp4", time: "10h30", caption: "[Un petit clip du travail]" },
-    { src: "assets/exemple-story-3.jpg", time: "12h30", caption: "La pause déjeuner" },
-    { src: "assets/exemple-story-4.jpg", time: "23h40", caption: "Et la fin de journée : je t'écris." }
+    { src: "assets/story0.jpeg", time: "6h18", caption: "Le réveil. Oui, c'est pas facile le matin" },
+    { src: "assets/story1.jpeg", time: "6h30", caption: "On démarre la journée avec un peu d'énergie quand même" },
+    { src: "assets/story2.jpeg", time: "6h45", caption: "Enfin prêt à partir !" },
+    { src: "assets/story3.mp4", time: "6h50", caption: "On sort !" },
+    { src: "assets/story4.jpeg", time: "6h51", caption: "Il fait pas très chaud" },
+    { src: "assets/story5.mp4", time: "7h25", caption: "Arrivé au boulot" },
+    { src: "assets/story6.jpeg", time: "7h35", caption: "Mon petit bureau de travail" },
+    { src: "assets/story7.jpeg", time: "9h30", caption: "La pause café évidemment" },
+    { src: "assets/story8.jpeg", time: "11h30", caption: "Miam Miam" },
+    { src: "assets/story9.jpg", time: "17h00", caption: "Fini !" },
+    { src: "assets/story10.mp4", time: "17h05", caption: "Direction la maison" },
+    { src: "assets/story11.mp4", time: "17h50", caption: "Enfin chez moi" },
+    { src: "assets/story12.jpg", time: "18h00", caption: "Je retrouve mon setup, il m'a manqué" },
+    { src: "assets/story13.jpeg", time: "18h10", caption: "Mon magnifique pc" },
+    { src: "assets/story14.mp4", time: "19h40", caption: "Pour éviter de puer un peu trop" },
+    { src: "assets/story15.mp4", time: "23h00", caption: "Dodo !!" },
   ],
-  end: "Dans quatre jours, ce sera ensemble qu'on passera nos journées"
+  end: "Bon évidemment toutes les journées ne se ressemblent pas, mais ça donne une idée !"
 },
       ]
     },
@@ -328,7 +340,7 @@ window.CALENDAR = {
       day: 20,
       title: "Un ciné, un jour",
       blocks: [
-        { type: "text", text: "Notre première séance de cinéma, dans la même salle, pour de vrai. Tu choisis le film, je m'occupe du pop-corn." },
+        { type: "quote", text: "Notre première séance de cinéma, dans la même salle, pour de vrai. Tu choisis le film, je m'occupe du pop-corn." },
 {
   type: "ticket",
   kicker: "Entrée pour deux",
@@ -349,10 +361,11 @@ window.CALENDAR = {
     },
     {
       day: 21,
-      title: "Manucure",
+      title: "Surprise pour nous deux",
       blocks: [
-        { type: "quote", text: "Un Bon « Manucure » à activer quand tu veux ! Tu prends rendez-vous, je m'occupe du reste ^^" },
-        { type: "note", text: "Petit bonus : si tu n'as pas envie de manucure, ce bon marche aussi pour un petit coffret bien-être de ton choix. Une brosse à cheveux, une crème, un rouge à lèvres, un eye-liner… L'idée, c'est juste que tu prennes soin de toi, en te faisant plaisir." },
+        { type: "emoji", emoji: "🎉​" },
+        { type: "image", src: "assets/portecle.png", caption: "(L'image est un exemple, je n'ai encore rien confirmé)" },
+        { type: "quote", text: "Aujourd'hui, la case est pour nous deux !\n\nJe te propose qu'on s'achète des portes-clés : un pour toi, un pour moi. Pour qu'on est un petit truc de l'autre, tous les jours, même quand on est loin.\n\nJ'ai déjà des petites idées !" },
       ]
     },
     {
