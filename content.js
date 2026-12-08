@@ -21,8 +21,8 @@
 
 window.CALENDAR = {
   config: {
-    title: "Pour toi,",
-    subtitle: "p'tit cœur",
+    title: "Pour la meilleure,",
+    subtitle: "Cricri",
     year: 2026,
     mysteryWord: "CERISE",
     signature: "XO",   // petite signature en bas de chaque carte ("" pour l'enlever)
@@ -35,7 +35,7 @@ window.CALENDAR = {
       title: "Lettre d'ouverture",
       blocks: [
         { type: "emoji", emoji: "💌" },
-{ type: "quote", text: "Bienvenue dans ton calendrier p'tit cœur ^^\n\nPendant 24 nuits, une case s'ouvre à minuit. Certaines te feront rire, d'autres pourront te faire un peu rougir, et pas mal cachent de vrais cadeaux. Les règles sont simples : une case par jour, pas de triche, et tu peux relire les cases ouvertes quand tu veux !" },
+{ type: "quote", text: "Bienvenue dans ton calendrier chou ^^\n\nPendant 24 nuits, une case s'ouvre à minuit. Certaines te feront rire, d'autres pourront te faire un peu rougir, et pas mal cachent de vrais cadeaux. Les règles sont simples : une case par jour, pas de triche, et tu peux relire les cases ouvertes quand tu veux !" },
 { type: "countdown", day: 19, text: "jours avant de se voir" },
 { type: "note", text: "Et sans oublier, un petit Bon de 10€ pour : une boisson chaude, un Dragon mango (avec citronnade évidemment), ou ce qui te fait envie ! C'est le premier jour, ça se fête !" },
       ]
@@ -231,7 +231,7 @@ window.CALENDAR = {
       day: 13,
       title: "Ouvre quand…",
       blocks: [
-        { type: "quote", text: "Voici 6 lettres qui vont t'accompagner quand tu en auras besoin, je suis là ptit cœur !" },
+        { type: "quote", text: "Voici 6 lettres qui vont t'accompagner quand tu en auras besoin, je t'adore chou !" },
         {
   type: "envelopes",
   items: [
@@ -258,13 +258,13 @@ window.CALENDAR = {
   type: "program",
   days: [
     { day: "Sam 19", emoji: "🫶🏻", name: "Enfin",
-      items: ["Enfin on se rencontre en vrai", "Notre premier repas ensemble", "Une soirée chill à parler de tout et de rien"] },
+      items: ["On se rencontre en vrai", "Notre premier petit repas ensemble", "Une soirée chill à parler de tout et de rien"] },
     { day: "Dim 20", emoji: "🎬", name: "Cinéma",
       items: ["Grasse matinée évidemment", "Une balade au marché de Noël", "Le ciné du soir ^^"] },
     { day: "Lun 21", emoji: "✨", name: "Rien que nous",
       items: ["Une journée pour faire ce qu'on veux", "Petit tour de la ville et des boutiques", "Un film tranquille, avec une bonne commande évidemment"] },
     { day: "Mar 22", emoji: "📸", name: "Le départ",
-      items: ["Plein de souvenirs", "Tu vas te préparer pour les fêtes", "Tu me manqueras déjà"] }
+      items: ["Plein de souvenirs", "Tu te prépares pour les fêtes", "Tu me manqueras déjà"] }
   ]
 },
 { type: "title", text: "Et plus tard…" },
@@ -275,7 +275,7 @@ window.CALENDAR = {
       day: 15,
       title: "Un peu de moi",
       blocks: [
-        { type: "text", text: "Tu m'as souvent demandé à quoi ressemblaient mes journées. Alors voilà : une journée avec moi, du réveil au coucher." },
+        { type: "quote", text: "Tu te demandes probablement à quoi ressemblent mes journées. Alors voilà : une journée avec moi, du réveil au coucher !" },
 {
   type: "stories",
   title: "Une journée avec moi",
